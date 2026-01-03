@@ -1,7 +1,6 @@
 
   # Fintech Dashboard UI Design
 
-  This is a code bundle for Fintech Dashboard UI Design. The original project is available at https://www.figma.com/design/JzVeUiWRFsdJIvjFIHrlOI/Fintech-Dashboard-UI-Design.
 
   ## Running the code
 
